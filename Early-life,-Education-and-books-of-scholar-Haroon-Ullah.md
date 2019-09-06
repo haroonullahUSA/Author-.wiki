@@ -2,7 +2,7 @@
 
 In 1999, Haroon graduated Bachelor of Arts from Whitman College in Politics. In 2002, he earned a master’s degree at Harvard University’s John F. Kennedy School of Government. Thereafter Haroon earned a joint PhD in Political Science and Public Policy from the University of Michigan. 
 
-https://i.ytimg.com/vi/H3OzGqwLq_c/maxresdefault.jpg
+![](https://i.ytimg.com/vi/H3OzGqwLq_c/maxresdefault.jpg)
 
 Famous books are written by Haroon Ullah 
 
