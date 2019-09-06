@@ -1,7 +1,9 @@
 [Haroon Ullah](https://medium.com/@haroonullah915/early-life-education-and-books-of-scholar-haroon-ullah-c886d370da0d) researchers on social issue prevailing in the Middle East and South Asia, often Pakistan and Afghanistan.  He is a famous American writer, scholar, diplomat and educator. Ullah has researched in different fields, where he studied the roots of Islamic extremism and conducted field experiments and gauged opinions. 
 
-In 1999, Haroon graduated Bachelor of Arts from Whitman College in Politics. In 2002, he earned master’s degree at Harvard University’s John F. Kennedy School of Government. Thereafter Haroon earned a joint PhD in Political Science and Public Policy from the University of Michigan. 
+In 1999, Haroon graduated Bachelor of Arts from Whitman College in Politics. In 2002, he earned a master’s degree at Harvard University’s John F. Kennedy School of Government. Thereafter Haroon earned a joint PhD in Political Science and Public Policy from the University of Michigan. 
+
 https://i.ytimg.com/vi/H3OzGqwLq_c/maxresdefault.jpg
+
 Famous books are written by Haroon Ullah 
 
 Vying for Allah’s Vote: Understanding Islamic Parties, and Extremism in Pakistan
