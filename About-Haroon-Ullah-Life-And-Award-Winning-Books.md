@@ -2,7 +2,7 @@
 
 ![](https://miro.medium.com/max/310/1*_xNzAoGnHoOYfc2Mi2UHJw.jpeg)
 
-**Ullah’s early life and education **
+**Ullah’s early life and education**
 
 In 1999, Haroon graduated from Whiteman College with a Bachelor of Arts degree in Politics. In 2002, he earned a Master’s degree at Harvard University’s John F. Kennedy School of Government. Thereafter Haroon earned a joint PhD in Political Science and Public Policy from the University of Michigan. Haroon was part of the US Secretary of State’s Policy Planning Staff, working with US Ambassador Richard Holbrooke on the policy concerning Pakistan and Afghanistan. He has also worked as an Adjunct Assistant Professor of Georgetown University’s School of Foreign at the Centre for Security Studies. 
 
